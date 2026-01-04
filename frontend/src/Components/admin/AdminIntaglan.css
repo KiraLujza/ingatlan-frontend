@@ -1,0 +1,109 @@
+
+.admin-ingatlan-container {
+    max-width: 900px;
+    margin: 2.5rem auto;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+
+.admin-ingatlan-container h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    color: #212529;
+    border-bottom: 2px solid #f1f3f5;
+    padding-bottom: 0.5rem;
+}
+
+
+.form-blokk {
+    margin-bottom: 1.2rem;
+}
+
+.form-blokk label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #343a40;
+}
+
+
+.admin-ingatlan-container input,
+.admin-ingatlan-container select,
+.admin-ingatlan-container textarea {
+    width: 100%;
+    padding: 0.6rem 0.7rem;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    font-size: 0.95rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin-ingatlan-container input:focus,
+.admin-ingatlan-container select:focus,
+.admin-ingatlan-container textarea:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.15);
+}
+
+
+.form-blokk input[type="checkbox"] {
+    width: auto;
+    margin-right: 0.5rem;
+    transform: scale(1.1);
+}
+
+
+.admin-ingatlan-container img {
+    margin-top: 0.5rem;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+
+.admin-ingatlan-container button {
+    padding: 0.55rem 1.2rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+
+.btn-mentes {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.btn-mentes:hover {
+    background: #0b5ed7;
+    transform: translateY(-1px);
+}
+
+
+.btn-vissza {
+    background: #6c757d;
+    color: #fff;
+    margin-left: 0.6rem;
+}
+
+.btn-vissza:hover {
+    background: #5c636a;
+    transform: translateY(-1px);
+}
+
+
+.footer {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #868e96;
+    border-top: 1px solid #f1f3f5;
+    padding-top: 1rem;
+}

@@ -1,0 +1,11 @@
+.ingatlanok label {
+    font-weight: bold;
+}
+
+.ingatlanok select {
+    padding: 0.4rem;
+}
+
+.ingatlan-grid {
+    margin-top: 1rem;
+}

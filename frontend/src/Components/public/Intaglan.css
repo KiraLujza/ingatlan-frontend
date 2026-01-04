@@ -1,0 +1,79 @@
+
+.ingatlan-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.ingatlan-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+.ingatlan-kep {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.ingatlan-tartalom {
+    padding: 1.2rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.ingatlan-tartalom h3 {
+    margin: 0 0 0.6rem 0;
+    font-size: 1.1rem;
+    color: #212529;
+}
+
+
+.ingatlan-tartalom .leiras {
+    font-size: 0.9rem;
+    color: #495057;
+    margin-bottom: 0.7rem;
+    flex-grow: 1;
+}
+
+
+.ingatlan-tartalom .ar {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #0d6efd;
+    margin-bottom: 0.6rem;
+}
+
+
+.ok {
+    color: #198754;
+    font-weight: 600;
+}
+
+.nem-ok {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+
+.ingatlan-tartalom button {
+    margin-top: 0.5rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    background: #0d6efd;
+    color: #fff;
+    transition: background 0.2s, transform 0.1s;
+}
